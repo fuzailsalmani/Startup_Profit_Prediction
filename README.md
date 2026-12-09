@@ -36,7 +36,7 @@ A **synthetic dataset of 1,000 startups** created with Python (NumPy and Pandas)
 - Features are independent of each other, so there is no multicollinearity.
 
 ![Correlation Heatmap](images/correlation_heatmap.png)
-![R&D Spend vs Profit](images/rd_spend_vs_profit.png)
+![R&D Spend vs Profit](images/R&D_spend_vs_profit.png)
 
 ## Model Results
 
