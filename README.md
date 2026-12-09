@@ -35,8 +35,8 @@ A **synthetic dataset of 1,000 startups** created with Python (NumPy and Pandas)
 - `rd_spend` has the strongest link with profit (correlation 0.87), then `marketing_spend` (0.42).
 - Features are independent of each other, so there is no multicollinearity.
 
-![Correlation Heatmap](images/correlation_heatmap.png) |
-![R&D Spend vs Profit](images/R&D_spend_vs_profit.png) |
+![Correlation Heatmap](images/correlation_heatmap.png)
+![R&D Spend vs Profit](images/R&D_spend_vs_profit.png)
 
 ## Model Results
 
